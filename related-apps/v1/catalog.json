@@ -1,11 +1,22 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-08-29T00:00:00Z",
+  "updatedAt": "2026-12-19T00:00:00Z",
   "groups": [
     {
       "id": "matching-learning",
       "name": "マッチング学習シリーズ",
       "apps": [
+        {
+          "id": "home-position-master",
+          "bundleIdentifier": "app.tailored4u.homepositionmaster",
+          "name": "ホームポジション マスター",
+          "subtitle": "キーと指をクイズで覚えるタイピング練習",
+          "appStoreId": "6847634889",
+          "appStoreURL": "https://apps.apple.com/jp/app/id6847634889",
+          "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f9/5f/35/f95f35e8-29f3-614f-f7fc-9b2525dbca20/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
+          "isPublished": true,
+          "sortOrder": 1
+        },
         {
           "id": "shortcut-key-win",
           "bundleIdentifier": "com.tailored4uapp.ShortcutKeyWin",
@@ -15,7 +26,7 @@
           "appStoreURL": "https://apps.apple.com/jp/app/id6799621275",
           "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/5b/38/b6/5b38b64f-eaea-4c94-c6e9-fe9c50c07e1b/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
           "isPublished": true,
-          "sortOrder": 1
+          "sortOrder": 2
         },
         {
           "id": "excel-formula-matching",
@@ -26,7 +37,7 @@
           "appStoreURL": "https://apps.apple.com/jp/app/id6803084177",
           "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/f2/07/cd/f207cd08-4097-5f2a-efab-12c33b4c2fde/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
           "isPublished": true,
-          "sortOrder": 2
+          "sortOrder": 3
         },
         {
           "id": "shortcut-key-mac",
@@ -37,7 +48,7 @@
           "appStoreURL": "https://apps.apple.com/jp/app/id6804139859",
           "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/05/8f/40/058f4062-774f-5003-0fe4-956dfd24be6f/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
           "isPublished": true,
-          "sortOrder": 3
+          "sortOrder": 4
         },
         {
           "id": "matching-git",
@@ -48,7 +59,7 @@
           "appStoreURL": "https://apps.apple.com/jp/app/id6820950128",
           "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8b/00/8c/8b008cab-5c72-b021-d7ca-343bcf052bcd/AppIcon-0-0-1x_U007epad-0-1-85-220.png/100x100bb.jpg",
           "isPublished": true,
-          "sortOrder": 4
+          "sortOrder": 5
         }
       ]
     }
